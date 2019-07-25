@@ -17,4 +17,4 @@ You can now open Barcode Buddy by visiting your webservers URL.
 
 ## Websockets
 
-If you have access to your webservers command line and are a somewhat advanced user, it is recommended to set up the [[websocket server|Websockets]].
+If you have access to your webservers command line and are a somewhat advanced user, it is recommended to set up the [[websocket server|Installation:-Websockets]].
